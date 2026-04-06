@@ -657,7 +657,7 @@ body { font-family: 'Sora', sans-serif; background: #f8f7f4; color: #1a1a1a; lin
    GLOBAL FOOTER CTA
 ════════════════════════════════════════ */
 #global-footer-cta { padding: 0 1.5rem; }
-.footer-cta { background: linear-gradient(255.96deg, #9647DB 0%, #005FF9 100%); border-radius: 28px; padding: 3.5rem 2rem; text-align: center; color: #fff; margin: 3rem auto 0; position: relative; overflow: hidden; max-width: 1000px; }
+.footer-cta { background: linear-gradient(255.96deg, #9647DB 0%, #005FF9 100%); border-radius: 28px; padding: 3.5rem 2rem; text-align: center; color: #fff; margin: 3rem auto; position: relative; overflow: hidden; max-width: 1000px; }
 .footer-cta::before { content:''; position:absolute; top:-60px; right:-60px; width:240px; height:240px; background:rgba(255,255,255,0.06); border-radius:50%; }
 .footer-cta::after { content:''; position:absolute; bottom:-80px; left:-40px; width:280px; height:280px; background:rgba(255,255,255,0.04); border-radius:50%; }
 .footer-cta h2 { font-size: clamp(1.4rem, 4vw, 2rem); font-weight: 700; margin-bottom: 0.6rem; }
